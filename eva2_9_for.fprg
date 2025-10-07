@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="eva2_9_for"/>
+        <attribute name="authors" value="chchc"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-03 05:49:48 PM"/>
+        <attribute name="created" value="Y2hjaGM7Q0hJRE9SSVNQQzsyMDI1LTEwLTAzOzA1OjQyOjEwIFBNOzI1MTg="/>
+        <attribute name="edited" value="Y2hjaGM7Q0hJRE9SSVNQQzsyMDI1LTEwLTAzOzA1OjQ5OjQ4IFBNOzE7MjY0NA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="elote" type="Integer" array="False" size=""/>
+            <for variable="elote" start="1" end="9" direction="inc" step="1">
+                <output expression="&quot;Y HOLA QUE TAL CHICOS&quot;" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
